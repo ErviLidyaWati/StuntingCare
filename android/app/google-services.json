@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "542832766454",
+    "project_id": "stuntcare-71cfd",
+    "storage_bucket": "stuntcare-71cfd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542832766454:android:367043a659595e23172bd7",
+        "android_client_info": {
+          "package_name": "com.example.stunt_care"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkmUAewceNCvZCJHjcpuDTZO0ez_k3FTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
